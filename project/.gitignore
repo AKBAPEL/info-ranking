@@ -1,0 +1,16 @@
+/ir-project-data/
+/artifacts/
+/local_notes/
+/report/
+/.venv/
+/.venvs/
+/submission*.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+index/
+indexdir/
+*.pkl
+submission.csv
+.DS_Store

@@ -1,0 +1,20 @@
+{
+  "variant": "ltr",
+  "linguistic": true,
+  "leaves": 31,
+  "rounds": 500,
+  "train_all": true,
+  "weights": {
+    "ltr": 0.1,
+    "bge": 0.9
+  },
+  "bge": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "splits": "dev,test",
+    "batch_size": 64,
+    "max_length": 128,
+    "encode_batch": 512,
+    "scores": "bge_scores.npz"
+  }
+}
