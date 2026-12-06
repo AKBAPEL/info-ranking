@@ -28,8 +28,6 @@ CPU допустим, но заметно медленнее; с готовым�
 |---|---|
 | `solution.py`, `vkmarco/`, `configs/` | Точка входа, обработка данных, признаки, нейрореранкер и финальные параметры |
 | `experiments/`, `tests/` | Эксперименты, построение графиков и тесты |
-| [`report/report.md`](report/report.md), [`report/defense.md`](report/defense.md), [`report/slides.md`](report/slides.md) | Полный анализ, сценарий на 5–7 минут и слайды |
-| [`report/reproduction.md`](report/reproduction.md), [`report/checklist.md`](report/checklist.md) | Воспроизведение и статус сдачи |
 | [`submissions/submission_ltr_bge.csv`](submissions/submission_ltr_bge.csv) | Эталонный локальный CSV для сверки |
 
 - Начните с BM25F из ДЗ2. Это и признак для модели, и бейзлайн, с которым сравнивается всё остальное.
